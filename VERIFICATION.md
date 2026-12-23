@@ -21,34 +21,41 @@ How we know this skill reproduces the design direction of Raycast's marketing si
 | 1 | 3 x 2 | 88.3 | 93.2 | 87.2 | D 81.5 | 94.7 | 7.2 | 11.3 | Not yet. Light art rebuilt, stacked section gaps, story cards, pricing table, enterprise panel, blueprint rules |
 | 2 | 3 x 2 | 90.7 | 95.9 | 88.2 | D 84.8 | 94.6 | 7.1 | 13.1 | Pass. Light varied per brand, own line figures, local-service recipe, tinted cards |
 | 3 | 3 x 2 | 92.0 | 97.3 | 90.1 | D 85.2 | 94.5 | 6.8 | 13.0 | Pass |
+| 4 | 3 x 2 | **90.9** | **95.7** | 88.4 | D 81.5 | 95.0 | 7.9 | 12.1 | **Pass. This is the published version** |
 
-Round 3 was run although round 2 had passed, because the light art and recipes changed after it. Small stacking, clipping and small-screen fixes and a few wording changes were made after round 3 and were checked by screenshot, not scored again.
+Rounds 1 to 3 used slanted light bars close to Raycast's own hero artwork. A review rejected that as too near a copy. Before round 4 the slanted light was removed everywhere (hero, inner pages, cards, footer) and replaced by five other forms chosen from the brand's subject; three section orders replaced one; the keyboard-like tile wall became optional. The raw score fell from 92.0 to 90.9, mostly in Decorative details, because judges compare with the original artwork. That cost was accepted and nothing was changed back. It clears the raw target by 0.9 points, which is inside judge noise.
+
+After the round 4 pages were made, one phone-only spacing rule for inner-page heroes was added. It does not affect the 1440px pages that were scored.
 
 ## 4. Final round detail
 | page | judges | T | C | L | Comp | D | G | weighted |
 |---|---|---|---|---|---|---|---|---|
-| A | 2 | 95 | 88 | 91 | 90 | 83 | 90 | **90.1** |
-| B | 2 | 94 | 94 | 92 | 93 | 86 | 92 | **92.2** |
-| C | 2 | 96 | 95 | 94 | 94 | 87 | 94 | **93.7** |
-| alt | 2 | 12 | 8 | 22 | 14 | 12 | 8 | **13.0** |
-| calib | 2 | 98 | 93 | 93 | 94 | 92 | 96 | **94.5** |
-| neg | 2 | 9 | 3 | 13 | 8 | 2 | 4 | **6.8** |
+| A | 2 | 92 | 88 | 89 | 88 | 82 | 88 | **88.4** |
+| B | 2 | 95 | 93 | 92 | 92 | 78 | 92 | **91.2** |
+| C | 2 | 96 | 94 | 94 | 94 | 84 | 94 | **93.1** |
+| alt | 2 | 12 | 7 | 20 | 12 | 14 | 7 | **12.1** |
+| calib | 2 | 98 | 94 | 94 | 96 | 92 | 96 | **95.0** |
+| neg | 2 | 12 | 4 | 14 | 8 | 2 | 4 | **7.9** |
 
-A = homepage, B = enterprise page, C = pricing page.
+A = homepage (`aperture`), B = enterprise page (`ribbons`), C = pricing page (`columns`).
 
 ## 5. Generalisation test
-| example | domain / accent | style score (2 judges, against the real homepage) | leaks of reference terms | clearly its own brand? |
-|---|---|---|---|---|
-| Marlow Dental | dental clinic, teal | 89.5 | 0 | yes |
-| Pocketwise | budgeting app, violet | 89.1 | 0 | yes |
-| Ember & Oak | coffee roaster, amber | 89.4 | 0 | yes |
+Built and judged on the published version. All pages pass `render_check.mjs` at 1440 and 390px.
+| example | domain / accent | light form | style score (2 judges, against the real homepage) | leaks of reference terms | clearly its own brand? |
+|---|---|---|---|---|---|
+| Marlow Dental | dental clinic, teal | `arcs` | 87.2 | 0 | yes |
+| Pocketwise | budgeting app, violet | `ribbons` | 89.2 | 0 | yes |
+| Ember & Oak | coffee roaster, amber | `bloom` | 87.6 | 0 | yes |
 
-The first dental example scored about 79, below the target of 85. The skill's recipe for local businesses was too thin; it was rewritten and all three examples were rebuilt by new agents.
+The dental and budgeting agents chose their light form themselves. The first coffee agent also chose `arcs`; so that the examples show different forms, a second fresh agent built the coffee page with `bloom` fixed in its brief. The first coffee page was not judged.
 
 ## 6. Known gaps
-- Judge noise is about 3 points, so read 92.0 as "about 90 to 95". Judges here are AI agents, not people.
+- Judge noise is about 3 points, so read 90.9 as "about 88 to 94". Judges here are AI agents, not people.
 - The different-site control was a light-themed site, which is easy to tell apart. No dark competitor site was tested.
-- All three originality judges said "own brand" but also that the diagonal grainy light is the closest thing to Raycast's own artwork, followed by the closing tile wall and the blueprint grid. For more distance, use another seed, `data-flip`, or drop those sections.
-- Judges still find the light flatter and more regular than the original renders, and the line figures simpler.
-- The hero note crosses the light in some arrangements; check its contrast.
-- No photo carousel, phone frame or sign-up form pattern is included.
+- Originality judges no longer name a copied artwork. They still find the hero stack (headline, button, mono note, chip), the testimonial layout and the blueprint grid close to Raycast's arrangement.
+- `bloom` seeds look alike; the other forms vary more.
+- In the bezel and in wide cards the light can be hidden behind a large panel; move the panel or the mask. With `aperture`, mid-page light can reach behind a heading.
+- The homepage template's own section gaps vary (about 220 to 620px) around the stated 450px.
+- `--tone-3` can look out of place with some accents (gold beside teal, magenta beside amber).
+- No ready-made phone frame, photo carousel, sign-up form or quote-only testimonial. Dim grey notes are low in contrast.
+- `render_check.mjs` does not detect overlapping text or wrapped labels; look at the screenshots.
