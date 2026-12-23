@@ -11,10 +11,10 @@ This skill borrows **how** Raycast's marketing pages are designed: structure, li
 Marketing pages only. There is no dashboard mode in this version. For screens inside a logged-in product, say so and use another system; do not stretch these files to cover it.
 
 ## Step 1: brand brief (write it down first)
-- **Brand:** name, simple mark and wordmark, and **one accent** set as `--accent` in the BRAND block. It must be saturated and mid-light (oklch lightness .62 to .78) so it glows on black. Darken or brighten a brand colour that falls outside this.
+- **Brand:** name, simple mark and wordmark, and **one accent** set as `--accent` in the BRAND block. It must be saturated and mid-light (oklch lightness .62 to .78) so it glows on black. If the user fixed the exact colour, keep it; if you choose, stay in this range.
 - **Product and domain**, **audience and voice:** headlines of 2 to 6 plain words, sentence case; one concrete sentence under them; no exclamation marks.
 - **Information architecture:** real nav items (max 8), one main action, plans, footer groups.
-- **The object:** choose the thing this product's world is made of (keys, tickets, swatches, dishes, parts). It replaces keyboard keys in the tile field: draw it, or print its real labels, on the tiles.
+- **The object:** choose the thing this product's world is made of (keys, tickets, swatches, dishes, parts). It replaces keyboard keys in the tile field: draw it, or print its real labels, on the tiles. Arrange the closing field in the object's own form (a shelf, a seating plan, a chart, a pegboard). Rows of squares over one wide lit bar read as a keyboard: avoid that unless keys are the product.
 - **The light:** choose a `data-seed` for the slats and streaks by looking at two or three, and `data-flip` if it suits, so the hero art is this brand's own arrangement.
 
 ## Step 2: build
@@ -23,7 +23,8 @@ Marketing pages only. There is no dashboard mode in this version. For screens in
 3. Choose a recipe; keep, drop or reorder sections by ROLE.
 4. Rewrite every word and redraw every product panel for this product. Invented quotes, customers and numbers are not allowed in real work: use supplied facts or drop the section.
 5. Keep an unbuilt source copy: `python3 <skill-dir>/scripts/build.py page.src.html page.html`. The build replaces the markers, so rebuild from the source.
-6. Screenshot at 1440 and 390 and run the checklist.
+6. Remove template icons you did not use. If there is no newsletter, replace that footer row with the address, hours or one action.
+7. Screenshot at 1440 and 390 and run the checklist.
 
 `references/design-rules.md` holds every measured value. Read it before adding any component of your own.
 
@@ -47,11 +48,11 @@ Marketing pages only. There is no dashboard mode in this version. For screens in
 - Every section has its own full padding, so the gaps add up: `ng-section` (168 top and bottom) stacks to about 336px of black between blocks on inner pages, `ng-section--home` (224) to about 450px on the homepage. Do not halve them.
 
 ## Imagery
-Frames show the product itself. Software: draw its real UI with `ng-palette` and `ng-window`. Physical or local business: a dark, low-key photo supplied by the user in the bezel, or a panel of real information (today's schedule, menu, route) in the same window style, titled for that business. Drop the menu bar, traffic lights and dock when the product is not software. Figures are line drawings with one lit part. Icons are 16px, 1.5 stroke, round caps.
+Frames show the product itself. Software: draw its real UI with `ng-palette` and `ng-window`. Physical or local business: a dark, low-key photo supplied by the user in the bezel, or a panel of real information (today's schedule, menu, route) in the same window style, titled for that business. Drop the menu bar, traffic lights and dock when the product is not software. Phone apps: draw one or two simple phone outlines (hairline, r44) in the bezel instead of a desktop window. Figures are line drawings with one lit part. Icons are 16px, 1.5 stroke, round caps.
 
 ## Restraint
 No gradient text in colour, no accent-filled buttons or cards (tinted rail excepted), no large drop shadows, no emoji, no stock illustrations, no second typeface, no rounded-pill buttons, no centred body text longer than three lines, no scroll-hidden content, no colour illustration inside story cards or capability panels, no mixed icons in a feature list. Headings in `ng-duo` and `ng-lead` stay small: do not enlarge them to fill space.
-**Section heads:** 20px `ng-lead` on homepages and FAQs, 24px `ng-duo` on inner pages; never mix within a page except the FAQ.
+**Section heads:** 20px `ng-lead` on homepages and FAQs, 24px `ng-duo` on inner pages; 32px `ng-h2` only under an eyebrow, 24px `ng-duo` also for the fading sentence. Do not use other sizes.
 **Do not clone Raycast:** no redrawing of its own figures (search window layers, old computers, floppy disks, batteries), no command-launcher story, keyboard keys, slogans, names or logos unless the user's product truly needs them.
 
 ## Checklist
