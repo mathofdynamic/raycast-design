@@ -197,3 +197,4 @@ button.ng-row{width:100%;border:0;background:none;color:inherit;font:inherit;tex
 @media(max-width:900px){.ng-blue h3{margin-bottom:28px;padding-bottom:32px}.ng-key--wide{font-size:22px;line-height:26px}.ng-logos{gap:32px 36px;font-size:18px}}
 .ng-hero--home>.ng-art{height:100%}
 @media(max-width:900px){.ng-hero--home{min-height:760px;padding-bottom:110px}}
+@media(max-width:900px){.ng-hero:not(.ng-hero--home){padding-top:250px}}
