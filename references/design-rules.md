@@ -1,7 +1,7 @@
 # Measured design rules (1440px reference)
 "The accent" means the user's brand colour. Values come from computed styles and were checked against enlarged pixels.
 
-**Essence:** near-black page; one floating glass bar; one burst of diagonal light per page; very small, light-grey keycap buttons; quiet type with two-tone headings; huge empty gaps between sections.
+**Essence:** near-black page; one floating glass bar; a burst of diagonal light at the top, echoed small at the footer; very small, light-grey keycap buttons; quiet type with two-tone headings; huge empty gaps between sections.
 
 ## Tokens
 | Role | Value |
@@ -50,10 +50,10 @@ Two-tone heads: line one white, line two `#9c9c9d` (24px) or `#6a6b6c` (20px, ad
 - **Footer:** 200px above it empty; fins of light stand on its top hairline and bleed faintly below it; six 14px columns, 37px row step; newsletter row.
 
 ## Light art (`canvas.ng-art`)
-`slats` (home hero): parallel slats at about 48 degrees through the headline, razor-sharp lit right edge, stippled grain falling to black on the left, thin cool fringes on the outer slats. `streaks` (inner heroes, windows, cards): irregular soft bands behind and under the nav, gone by about 330px, above the headline. `fins` (footer). `silk` (grey waves in windows). Mid-page light uses `ng-art--mid` (soft on all sides, below the head); the bezel uses `ng-art--low`. Text never sits on a hard art edge. Add `data-fill` when the canvas is inside a card or window, so bands reach every edge. `data-tone="mono|cool"` changes light, `data-seed` changes the pattern.
+`slats` (home hero): parallel slats leaning 40 to 50 degrees through the headline, a different arrangement per `data-seed`, razor-sharp lit right edge, stippled grain falling to black on the left, thin cool fringes on the outer slats. `streaks` (inner heroes, windows, cards): irregular soft bands behind and under the nav, gone by about 330px, above the headline. `fins` (footer). `silk` (grey waves in windows). Mid-page light uses `ng-art--mid` (soft on all sides, below the head); the bezel uses `ng-art--low`. Text never sits on a hard art edge. Add `data-fill` when the canvas is inside a card or window, so bands reach every edge. `data-tone="mono|cool"` changes light, `data-seed` changes the pattern.
 
 ## Rhythm
-Section padding 168px top and bottom on inner pages, 224px on the homepage; paddings stack, giving about 336 and 450px of black. Head to content 64 to 90px. Nothing separates sections except space.
+Homepage heads 20px, inner pages 24px. Section padding 168px top and bottom on inner pages, 224px on the homepage; paddings stack, giving about 336 and 450px of black. Head to content 64 to 90px. Nothing separates sections except space.
 
 ## Motion
 150ms colour fades on hover; one slow orbiting light on the announcement chip; tabs swap instantly. No scroll reveals that hide content.

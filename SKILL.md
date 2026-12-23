@@ -14,7 +14,8 @@ Marketing pages only. There is no dashboard mode in this version. For screens in
 - **Brand:** name, simple mark and wordmark, and **one accent** set as `--accent` in the BRAND block. It must be saturated and mid-light (oklch lightness .62 to .78) so it glows on black. Darken or brighten a brand colour that falls outside this.
 - **Product and domain**, **audience and voice:** headlines of 2 to 6 plain words, sentence case; one concrete sentence under them; no exclamation marks.
 - **Information architecture:** real nav items (max 8), one main action, plans, footer groups.
-- **The object:** choose the thing this product's world is made of (keys, tickets, swatches, dishes, parts). It replaces keyboard keys in the tile field.
+- **The object:** choose the thing this product's world is made of (keys, tickets, swatches, dishes, parts). It replaces keyboard keys in the tile field: draw it, or print its real labels, on the tiles.
+- **The light:** choose a `data-seed` for the slats and streaks by looking at two or three, and `data-flip` if it suits, so the hero art is this brand's own arrangement.
 
 ## Step 2: build
 1. Copy `assets/template-home.html` to your output. For any other page type keep its head, sprite, nav, footer and scripts, and replace `<main>` using `references/sections.md`.
@@ -27,11 +28,11 @@ Marketing pages only. There is no dashboard mode in this version. For screens in
 `references/design-rules.md` holds every measured value. Read it before adding any component of your own.
 
 ## Page recipes
-- **Homepage:** slat hero with announcement chip → product in the bezel → belief + object field → tinted rail → bento flagship → voices → automation cards → fading sentence → community cards → blueprint → closing ask over object field → footer.
+- **Homepage:** slat hero with announcement chip → product in the bezel → belief + object field → tinted rail → bento flagship → voices → automation cards → fading sentence → community cards → blueprint → closing ask over object field → footer. Plans and FAQ may go in just before the closing ask.
 - **Feature page:** product hero (`ng-h1--tight` or tag + `ng-h1`) → window → chips → bento → 2 or 3 splits with eyebrows → plans → FAQ.
 - **Solution or enterprise page:** streak hero with one button and one grey text link → logo wall → six list panels → link strips + six short panels → three monochrome story cards → closing panel.
 - **Pricing:** streaks + segmented control → joined plans → enterprise panel → compare table → FAQ → footer (no closing ask).
-- **Local service, event, non-profit:** streak hero → photo or object in the bezel → three art cards → one voice → plans or price list → FAQ → closing panel.
+- **Local service, shop, event, non-profit:** use the homepage kit, not the quiet inner-page hero: slat hero with one real fact in the chip → bezel with the thing people come for (a visit picker, this week's times, the menu) → belief + object field, with the staff as wide tiles → tinted rail, one card per service → wide art card over two half cards → one voice → price list (`ng-prices` in an `ng-card`) → blueprint of how a visit or an order works → FAQ → closing ask over the object field → footer with 3 to 6 columns.
 - **Article index / article:** no art except the footer fins.
 
 ## Changes per brand / never changes
@@ -50,10 +51,11 @@ Frames show the product itself. Software: draw its real UI with `ng-palette` and
 
 ## Restraint
 No gradient text in colour, no accent-filled buttons or cards (tinted rail excepted), no large drop shadows, no emoji, no stock illustrations, no second typeface, no rounded-pill buttons, no centred body text longer than three lines, no scroll-hidden content, no colour illustration inside story cards or capability panels, no mixed icons in a feature list. Headings in `ng-duo` and `ng-lead` stay small: do not enlarge them to fill space.
-**Do not clone Raycast:** no command-launcher story, keyboard keys, slogans, names or logos unless the user's product truly needs them.
+**Section heads:** 20px `ng-lead` on homepages and FAQs, 24px `ng-duo` on inner pages; never mix within a page except the FAQ.
+**Do not clone Raycast:** no redrawing of its own figures (search window layers, old computers, floppy disks, batteries), no command-launcher story, keyboard keys, slogans, names or logos unless the user's product truly needs them.
 
 ## Checklist
-- [ ] Brief written; one accent; no other hard-coded colour.
+- [ ] Brief written; one accent; no other hue typed in by hand (use `--cool` and `--tone-3`, which derive from the accent, plus the greys).
 - [ ] Built from the template; `build.py` run; no PASTE comments left.
 - [ ] No template sentence, hotel content or Raycast wording remains.
 - [ ] Hero light has crisp edges on one side and fades on the other; headline is readable on it.

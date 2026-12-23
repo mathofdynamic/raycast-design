@@ -178,3 +178,16 @@ canvas.ng-art,.ng-art{position:absolute;inset:0;width:100%;height:100%;pointer-e
 .ng-key--wide{width:480px}.ng-i1 *{fill:color-mix(in oklab,var(--cool) 16%,#030d24)}
 .ng-consent{max-width:414px;margin-top:14px;font-size:12px;line-height:18px;font-weight:400;letter-spacing:.4px;color:var(--fg3)}
 @media(max-width:900px){.ng-people{overflow-x:auto;gap:8px;-webkit-mask-image:none;mask-image:none;scrollbar-width:none}.ng-head{padding-inline:24px}.ng-round{margin-left:8px}.ng-railbar>span{white-space:nowrap;flex:none}.ng-card>.ng-art{opacity:.25}.ng-key--wide{width:220px}}
+/* part 6: per-brand art, blueprint detail, small-business fixes */
+.ng-call path{stroke:var(--fg3);stroke-width:.8;fill:none}.ng-call circle{fill:var(--fg2)}.ng-call text{font:400 10px var(--mono);letter-spacing:.06em;text-transform:uppercase;fill:var(--fg3)}
+.ng-blue>div:not(.fig):not(.ng-blue__gap):not(.ng-blue__end){min-height:457px}.ng-blue>div:first-child{min-height:486px!important}.ng-blue h3{margin:0 -24px auto;padding:0 24px 56px;border-bottom:1px solid var(--s3)}
+.ng-blue>.ng-blue__gap{grid-column:1/-1;min-height:49px;padding:0;background:none}
+.ng-section--blue{padding:400px 0 290px}.ng-masked{-webkit-mask-image:linear-gradient(100deg,#000 40%,transparent);mask-image:linear-gradient(100deg,#000 40%,transparent)}
+.ng-art.ng-art--mid{height:380px;bottom:120px}
+button.ng-row{width:100%;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}button.ng-row[aria-selected=true]{background:rgba(255,255,255,.1)}
+.ng-foot__cols{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.ng-people>div{display:flex;align-items:center;gap:24px;padding:24px 26px;border:1px solid var(--line2);border-radius:16px;background:linear-gradient(137deg,var(--s2),var(--s1));color:var(--fg2);line-height:26px}.ng-people:has(>:only-child){-webkit-mask-image:none;mask-image:none}
+.ng-float{position:absolute;bottom:8px;display:flex;align-items:center;gap:10px;height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.14);border-radius:99px;background:rgba(46,47,54,.9);font-size:12px;color:var(--fg2)}.ng-float b{font-weight:500;color:#fff}
+.ng-prices{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}.ng-prices li{display:flex;justify-content:space-between;gap:24px;padding:20px 0;border-bottom:1px solid var(--s3)}.ng-prices b{font:400 14px/26px var(--mono);color:#fff}
+@media(max-width:900px){.ng-h1--home{font-size:40px}.ng-blue>div:not(.fig){min-height:200px!important}.ng-section--blue{padding:140px 0}.ng-masked{-webkit-mask-image:none;mask-image:none}.ng-prices{grid-template-columns:minmax(0,1fr)}.ng-people:has(>:only-child){justify-content:center}.ng-foot__cols{grid-template-columns:1fr 1fr}.ng-call{display:none}.ng-float:not(:last-child){display:none}}
+@media(max-width:900px){.ng-float,.ng-blue>.ng-blue__gap{display:none}}.ng-card h3 .ng-note{white-space:nowrap}
