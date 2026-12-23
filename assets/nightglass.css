@@ -162,3 +162,19 @@ canvas.ng-art,.ng-art{position:absolute;inset:0;width:100%;height:100%;pointer-e
 /* light behind a mid-page block: fades on every side, starts below the head */
 .ng-art.ng-art--mid{inset:auto 0 60px;height:460px;opacity:.85;-webkit-mask-image:radial-gradient(38% 50% at 52% 50%,#000 25%,transparent);mask-image:radial-gradient(38% 50% at 52% 50%,#000 25%,transparent)}
 .ng-bezel__screen>.ng-art--low{opacity:.7;-webkit-mask-image:radial-gradient(50% 45% at 45% 88%,#000,transparent);mask-image:radial-gradient(50% 45% at 45% 88%,#000,transparent)}
+/* part 5: refinements after round 2 */
+[hidden]{display:none!important}
+.ng-hero .ng-body{line-height:24px}.ng-hero .ng-actions{gap:24px;font-size:14px}
+.ng-logos+p{margin-bottom:0}.ng-logos--row2{margin-top:-8px}
+.ng-panel--flat{padding:20px;border-radius:16px;box-shadow:none}.ng-panel--flat .ng-icon{margin-bottom:12px}
+.ng-list .mute,.ng-list .mute b,.ng-list .mute svg{color:var(--fg2)}.ng-list .ng-new{display:inline-block;margin-left:8px;vertical-align:1px}.ng-list b .ng-new{font-weight:400}
+.ng-ent .ng-list{align-content:start}.ng-ent .ng-list b{margin-bottom:0}
+.ng-table{table-layout:fixed}.ng-table th:first-child{width:230px}.ng-more{display:flex;justify-content:center;margin-top:44px;font-size:14px}
+.ng-seal{stroke-width:.95}
+.ng-tinted{background:radial-gradient(75% 48% at 68% 26%,color-mix(in oklab,var(--tone) 74%,#03040a),transparent),linear-gradient(160deg,color-mix(in oklab,var(--tone) 26%,#04050a),color-mix(in oklab,var(--tone) 9%,#04050a))}
+.ng-tinted:nth-child(3n+1){background:radial-gradient(80% 50% at 18% 92%,color-mix(in oklab,var(--tone) 58%,#03040a),transparent),linear-gradient(200deg,color-mix(in oklab,var(--tone) 34%,#04050a),color-mix(in oklab,var(--tone) 10%,#04050a))}
+.ng-tinted:nth-child(3n){background:radial-gradient(60% 42% at 50% 34%,color-mix(in oklab,var(--tone) 80%,#03040a),transparent),radial-gradient(70% 40% at 90% 100%,color-mix(in oklab,var(--tone) 40%,#03040a),transparent),color-mix(in oklab,var(--tone) 11%,#04050a)}
+.ng-tinted__art svg{filter:drop-shadow(0 0 14px color-mix(in srgb,var(--tone) 80%,#fff))}
+.ng-key--wide{width:480px}.ng-i1 *{fill:color-mix(in oklab,var(--cool) 16%,#030d24)}
+.ng-consent{max-width:414px;margin-top:14px;font-size:12px;line-height:18px;font-weight:400;letter-spacing:.4px;color:var(--fg3)}
+@media(max-width:900px){.ng-people{overflow-x:auto;gap:8px;-webkit-mask-image:none;mask-image:none;scrollbar-width:none}.ng-head{padding-inline:24px}.ng-round{margin-left:8px}.ng-railbar>span{white-space:nowrap;flex:none}.ng-card>.ng-art{opacity:.25}.ng-key--wide{width:220px}}

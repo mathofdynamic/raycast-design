@@ -39,8 +39,8 @@ Marketing pages only. There is no dashboard mode in this version. For screens in
 **Never changes:**
 - `#07080a` page with no light sections and no full-width coloured bands.
 - One floating glass nav, 76px, with art or black behind it.
-- One main light per view: hero art at the top, fins at the footer, at most two more inside frames.
-- Buttons are light keycaps or dark glass, 36px high. The accent never fills a button.
+- One main light per view: hero art at the top, fins at the footer. Between them, light appears only inside frames and cards or softly behind one mid-page block, never two in the same view.
+- Buttons are light keycaps with a 16px leading icon, or dark glass, 36px high. The accent never fills a button.
 - Two-tone heads at 20 or 24px; only eyebrow sections use 32px.
 - Every surface has a hairline plus a 1px inner top highlight.
 - Every section has its own full padding, so the gaps add up: `ng-section` (168 top and bottom) stacks to about 336px of black between blocks on inner pages, `ng-section--home` (224) to about 450px on the homepage. Do not halve them.

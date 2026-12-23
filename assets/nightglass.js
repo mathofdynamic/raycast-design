@@ -36,7 +36,7 @@
     } else if (kind === 'fins') {
       const tops = [58, 8, 6, 18, 40, 62];
       for (let i = 0; i < 6; i++) for (let y = tops[i]; y < h; y++) {
-        const t = (y - tops[i]) / (h - tops[i]), ex = w * .1 + i * 95 + (y - tops[i]) * 1.18, wd = i ? 4 + (128 - i * 17) * ss(.12, .95, t) : 40 + 90 * t;
+        const t = (y - tops[i]) / (h - tops[i]), ex = w * .1 + i * 95 + (y - tops[i]) * 1.18, wd = i ? 4 + (140 - i * 25) * ss(.12, .95, t) : 40 + 90 * t;
         for (let s = 0; s < wd; s++) {
           const x = Math.floor(ex) - s; if (x < 0 || x >= w) continue;
           const body = (1 - ss(wd * .4, wd, s)) * ss(0, .3, t) * (s ? 1 : ex - Math.floor(ex)), lit = 1 - ss(0, 10, s);
@@ -87,6 +87,12 @@
   document.querySelectorAll('[data-tabs]').forEach(box => box.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     box.querySelectorAll('button').forEach(o => { const on = o === b; o.setAttribute('aria-selected', on); const t = o.dataset.show && document.getElementById(o.dataset.show); if (t) t.hidden = !on; });
-    if (b.dataset.set) document.querySelectorAll(`[data-${b.dataset.set}]`).forEach(n => { n.textContent = n.dataset[b.dataset.set]; });
+    /* Prices: <span data-monthly="$12" data-yearly="$10" data-max-monthly="$22" data-max-yearly="$18">. Period buttons: data-set="yearly"; level buttons inside a plan: data-level="" or "max". */
+    if (b.dataset.set) document.documentElement.dataset.period = b.dataset.set;
+    if (b.dataset.level !== undefined) b.closest('.ng-plan').dataset.level = b.dataset.level;
+    if (b.dataset.set || b.dataset.level !== undefined) document.querySelectorAll('[data-monthly]').forEach(n => {
+      const per = document.documentElement.dataset.period || 'yearly', lv = n.closest('.ng-plan')?.dataset.level, key = lv ? lv + per[0].toUpperCase() + per.slice(1) : per;
+      n.textContent = n.dataset[key] ?? n.dataset[per] ?? '';
+    });
   }));
 })();

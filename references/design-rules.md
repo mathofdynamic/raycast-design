@@ -10,7 +10,7 @@
 | Text: primary, secondary, muted, faint | `#fff`, `#9c9c9d`, `#6a6b6c`, `#434345` |
 | Hairline | white 6% (cards), 10 to 14% (windows), `#2f3031` (pricing) |
 | Radii | 6 tag, 8 button and input, 12 card, 16 nav, plan and small panel, 20 panel, 26 to 30 window and bento, 99 segmented |
-| Widths | 1204 page, 1110 plans, 1068 blueprint, 1020 windows and bento, 714 text and FAQ |
+| Widths | 1204 page, 1110 plans, 1068 blueprint, 1020 windows and bento, 700 text and FAQ |
 | Derived | `--cool` (a blue near hue 247 with the accent's chroma range; the second light in every page), `--tone-3` (accent hue + 270), `--accent-soft` (15%) |
 
 ## Type
@@ -44,7 +44,7 @@ Two-tone heads: line one white, line two `#9c9c9d` (24px) or `#6a6b6c` (20px, ad
 - **Bezel:** two nested hairline frames 8px apart (r20 and r13), menu bar, streak art behind one floating window, dock below.
 - **Pricing:** three joined columns in one r16 frame; the middle plan is lighter (`#222326` to `#151619`) and 16px taller at both ends. Price 64/600, unit and billing line in mono 14. One light button (middle), the others glass.
 - **Compare table:** hairline cells in `#1b1c1e`, 70px rows, centred values, bare white tick or 6px grey dot; 8px solid band between groups.
-- **FAQ:** 714px wide, 102px rows, 16/600 questions, dividers fading at both ends, chevron at right.
+- **FAQ:** 700px wide, 102px rows, 16/600 questions, dividers fading at both ends, chevron at right.
 - **Tinted card:** 360px wide, r20, whole card washed in one derived tone, one visual.
 - **Blueprint:** 3 x 356px hairline grid whose lines run past the frame and fade, 17px dot field in figure cells, `FIG_01` labels, isometric line art with one lit part in `--cool`, mono copy.
 - **Footer:** 200px above it empty; fins of light stand on its top hairline and bleed faintly below it; six 14px columns, 37px row step; newsletter row.
