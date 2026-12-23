@@ -1,17 +1,17 @@
 # Section patterns
 Copy a snippet, keep the classes, rewrite all copy. Icons: `<svg width="16" height="16"><use href="#check"/></svg>`; ids in the template sprite: mark menu tick seal arrow out chev right check plus cal bed key chat bolt user clock card grid search link. Add your own 16px, 1.5 stroke symbols for the domain.
-Homepage sections (bezel, tile field, tinted rail, bento, voice, automation cards, fading sentence, blueprint, closing ask) are in `assets/template-home.html`, each with a ROLE comment.
+Homepage sections (bezel, belief, tinted rail, bento, voice, automation cards, fading sentence, community, blueprint, closing ask) are in `assets/template-home.html`, each with a ROLE comment.
 
 ## Inner-page hero
 Use on feature, solution, pricing and lead pages. Art starts at the top edge and passes under the nav.
 ```html
-<header class="ng-hero"><canvas class="ng-art" data-art="streaks" data-seed="4"></canvas>
+<header class="ng-hero"><canvas class="ng-art" data-art="top"></canvas>
   <h1 class="ng-h1">Acme for clinics</h1>
   <p class="ng-body" style="max-width:400px;margin:12px auto 40px">One or two lines, about 40 characters each.</p>
   <div class="ng-actions"><a class="ng-btn">Book a demo</a><a class="ng-link ng-link--dim">Contact us <svg width="16" height="16"><use href="#arrow"/></svg></a></div>
   <p style="font-size:15px;font-weight:400;color:var(--fg3);margin-top:34px">Quiet helper line with <a class="ng-link">one link</a></p></header>
 ```
-The sub line stays grey, the second action is a grey text link with an arrow, and the headline sits below the light, not on it. On pricing pages drop the headline block: put an `h1` with class `ng-sr`, start at `padding-top:156px`, and lead with the segmented control directly on the art.
+The sub line stays grey, the second action is a grey text link with an arrow, and the headline sits below the light, not on it. On pricing pages drop the headline block: put an `h1` with class `ng-sr`, keep the top light, start at `padding-top:156px`, and lead with the segmented control directly on the art.
 
 ## Logo wall
 Directly under a hero. The section that follows keeps its normal 168px top padding and nothing more: about 195px to the next heading, the one tighter gap on the page. 7 to 11 names in two centred rows (6 then 5, `gap:56px 80px`). Only real customers; otherwise drop it or name the kinds of customer.
@@ -88,6 +88,12 @@ One light button, one or two grey text links, four one-line items with `#check`.
 ```html
 <div class="ng-wrap ng-panel ng-close"><div><h2 class="ng-h2 ng-h2--bold" style="font-weight:600;line-height:1.2">Bring Acme to your whole team.</h2><p class="ng-body" style="margin:24px 0 32px">One or two short lines.</p><div class="ng-actions" style="justify-content:flex-start;gap:24px;font-size:14px"><a class="ng-btn">Book a demo</a><a class="ng-link ng-link--dim">Contact us <svg width="16" height="16"><use href="#arrow"/></svg></a></div></div>
   <ul class="ng-list"><li><svg width="16" height="16"><use href="#check"/></svg><span>Works with your directory</span></li></ul></div>
+```
+
+## Tile wall (optional)
+Only for products that are a set of small labelled things. Shape it like that set (shelf, seating plan, chart, pegboard): vary rows and gaps, and light the one tile that matters. Do not place a wide lit bar in the bottom row; that reads as a keyboard.
+```html
+<div class="ng-keys" style="height:476px;justify-content:center"><div><span class="ng-key ng-key--c">A1</span><span class="ng-key ng-key--c">A2</span></div><div><span class="ng-key ng-key--c ng-key--on">B1</span><span class="ng-key ng-key--c">B2</span></div></div>
 ```
 
 ## Article index and article

@@ -1,7 +1,7 @@
 # Measured design rules (1440px reference)
 "The accent" means the user's brand colour. Values come from computed styles and were checked against enlarged pixels.
 
-**Essence:** near-black page; one floating glass bar; a burst of diagonal light at the top, echoed small at the footer; very small, light-grey keycap buttons; quiet type with two-tone headings; huge empty gaps between sections.
+**Essence:** near-black page; one floating glass bar; one directional grainy light at the top, echoed small at the footer; very small, light-grey keycap buttons; quiet type with two-tone headings; huge empty gaps between sections.
 
 ## Tokens
 | Role | Value |
@@ -41,16 +41,19 @@ Two-tone heads: line one white, line two `#9c9c9d` (24px) or `#6a6b6c` (20px, ad
 - **Panel:** 138deg `#1a1a1b` 70% to black 70%, r20, very faint grey outer haze; 36px icon tile and 16/600 title.
 - **Bento cell:** 2% white fill, 8% ring, r30, 24px padding, 30px gaps. Title 16/500, text 15/22 at 40% white. Visual fades out at its bottom.
 - **App window:** r26, 12% inner ring, traffic lights, 280px sidebar tinted by the accent, selected row 10% white.
-- **Bezel:** two nested hairline frames 8px apart (r20 and r13), menu bar, streak art behind one floating window, dock below.
+- **Bezel:** two nested hairline frames 8px apart (r20 and r13), menu bar, dim light behind one floating window, dock below.
 - **Pricing:** three joined columns in one r16 frame; the middle plan is lighter (`#222326` to `#151619`) and 16px taller at both ends. Price 64/600, unit and billing line in mono 14. One light button (middle), the others glass.
 - **Compare table:** hairline cells in `#1b1c1e`, 70px rows, centred values, bare white tick or 6px grey dot; 8px solid band between groups.
 - **FAQ:** 700px wide, 102px rows, 16/600 questions, dividers fading at both ends, chevron at right.
 - **Tinted card:** 360px wide, r20, whole card washed in one derived tone, one visual.
 - **Blueprint:** 3 x 356px hairline grid whose lines run past the frame and fade, 17px dot field in figure cells, `FIG_01` labels, isometric line art with one lit part in `--cool`, mono copy.
-- **Footer:** 200px above it empty; fins of light stand on its top hairline and bleed faintly below it; six 14px columns, 37px row step; newsletter row.
+- **Footer:** 200px above it empty; the page's light form stands on its top hairline and bleeds faintly below it; six 14px columns, 37px row step; newsletter row.
 
 ## Light art (`canvas.ng-art`)
-`slats` (home hero): parallel slats leaning 40 to 50 degrees through the headline, a different arrangement per `data-seed`, razor-sharp lit right edge, stippled grain falling to black on the left, thin cool fringes on the outer slats. `streaks` (inner heroes, windows, cards): irregular soft bands behind and under the nav, gone by about 330px, above the headline. `fins` (footer). `silk` (grey waves in windows). Mid-page light uses `ng-art--mid` (soft on all sides, below the head); the bezel uses `ng-art--low`. Text never sits on a hard art edge. Add `data-fill` when the canvas is inside a card or window, so bands reach every edge. `data-tone="mono|cool"` changes light, `data-seed` changes the pattern.
+**Material, the same in every form:** light on near-black with one razor-sharp lit edge; a hot core just behind it; a stippled grain falloff to black on the other side; a thin cool fringe where the light dies; uneven brightness along its length.
+**Form, different per brand:** `arcs`, `bloom`, `ribbons`, `aperture`, `columns`, set on `<html data-light data-seed>` and chosen with the table in SKILL.md.
+**Place:** `data-art="hero"` (homepage, 853px tall, leaves the headline area dark), `top` (inner pages, under the nav, gone by 325px), `foot` (stands on the footer line), `fill` (inside cards and windows). Mid-page light uses `ng-art--mid` with `fill`; the bezel uses `ng-art--low`. A single canvas may set its own `data-seed`, never another form. `data-tone="mono|cool"` changes the light colour. Text never sits on a hard art edge.
+The reference uses slanted parallel bars. This skill leaves them out on purpose.
 
 ## Rhythm
 Homepage heads 20px, inner pages 24px. Section padding 168px top and bottom on inner pages, 224px on the homepage; paddings stack, giving about 336 and 450px of black. Head to content 64 to 90px. Nothing separates sections except space.

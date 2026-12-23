@@ -175,7 +175,7 @@ canvas.ng-art,.ng-art{position:absolute;inset:0;width:100%;height:100%;pointer-e
 .ng-tinted:nth-child(3n+1){background:radial-gradient(80% 50% at 18% 92%,color-mix(in oklab,var(--tone) 58%,#03040a),transparent),linear-gradient(200deg,color-mix(in oklab,var(--tone) 34%,#04050a),color-mix(in oklab,var(--tone) 10%,#04050a))}
 .ng-tinted:nth-child(3n){background:radial-gradient(60% 42% at 50% 34%,color-mix(in oklab,var(--tone) 80%,#03040a),transparent),radial-gradient(70% 40% at 90% 100%,color-mix(in oklab,var(--tone) 40%,#03040a),transparent),color-mix(in oklab,var(--tone) 11%,#04050a)}
 .ng-tinted__art svg{filter:drop-shadow(0 0 14px color-mix(in srgb,var(--tone) 80%,#fff))}
-.ng-key--wide{width:480px}.ng-i1 *{fill:color-mix(in oklab,var(--cool) 16%,#030d24)}
+.ng-i1 *{fill:color-mix(in oklab,var(--cool) 16%,#030d24)}
 .ng-consent{max-width:414px;margin-top:14px;font-size:12px;line-height:18px;font-weight:400;letter-spacing:.4px;color:var(--fg3)}
 @media(max-width:900px){.ng-people{overflow-x:auto;gap:8px;-webkit-mask-image:none;mask-image:none;scrollbar-width:none}.ng-head{padding-inline:24px}.ng-round{margin-left:8px}.ng-railbar>span{white-space:nowrap;flex:none}.ng-card>.ng-art{opacity:.25}.ng-key--wide{width:220px}}
 /* part 6: per-brand art, blueprint detail, small-business fixes */
@@ -195,3 +195,5 @@ button.ng-row{width:100%;border:0;background:none;color:inherit;font:inherit;tex
 .ng-plans{position:relative}.ng-key--wide{line-height:36px;text-align:center}.ng-rail{padding-block:70px;margin-block:-70px}
 .ng-hero--home>.ng-art{-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
 @media(max-width:900px){.ng-blue h3{margin-bottom:28px;padding-bottom:32px}.ng-key--wide{font-size:22px;line-height:26px}.ng-logos{gap:32px 36px;font-size:18px}}
+.ng-hero--home>.ng-art{height:100%}
+@media(max-width:900px){.ng-hero--home{min-height:760px;padding-bottom:110px}}
